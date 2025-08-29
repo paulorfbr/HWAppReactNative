@@ -7,6 +7,7 @@ import React from 'react';
 import {View, Text} from 'react-native';
 import {SafeAreaView, SafeAreaProvider} from 'react-native-safe-area-context';
 import MyText from './components/MyTest/MyTest'; 
+import Item from './components/Item/Item'; 
 
 const App = () => {
   return (
@@ -17,8 +18,8 @@ const App = () => {
         </View>
         <View>
           <MyText />
-          <MyText />
-          <MyText />
+          <Item name={'Table'} price={'10'} />
+          <Item name={'Notebook'} price={'500'} />
         </View>
         <View>
           <Text>Footer</Text>
